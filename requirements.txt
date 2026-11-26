@@ -1,0 +1,2 @@
+# Core dependencies for simulation and headless analysis
+numpy>=1.24.0
